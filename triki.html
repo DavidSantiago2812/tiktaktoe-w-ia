@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triki — Tres en Línea</title>
+  <link rel="stylesheet" href="./css/triki.css">
+</head>
+<body>
+
+<div class="game-wrap">
+  <div class="game-title">TRIKI</div>
+  <div class="game-subtitle">dos jugadores</div>
+
+  <div class="score-bar">
+    <div class="score-cell">JUGADOR 1 (X)<span class="score-num" id="score-x">0</span></div>
+    <div class="score-cell">EMPATES<span class="score-num" id="score-d">0</span></div>
+    <div class="score-cell">JUGADOR 2 (O)<span class="score-num" id="score-o">0</span></div>
+  </div>
+
+  <div class="turn-indicator">
+    <div class="turn-dot x" id="turn-dot"></div>
+    <span id="turn-label">jugador 1</span>
+  </div>
+
+  <div class="status-msg" id="status">elige una casilla</div>
+
+  <div class="board">
+    <div class="cell" onclick="play(0)" id="c0"></div>
+    <div class="cell" onclick="play(1)" id="c1"></div>
+    <div class="cell" onclick="play(2)" id="c2"></div>
+    <div class="cell" onclick="play(3)" id="c3"></div>
+    <div class="cell" onclick="play(4)" id="c4"></div>
+    <div class="cell" onclick="play(5)" id="c5"></div>
+    <div class="cell" onclick="play(6)" id="c6"></div>
+    <div class="cell" onclick="play(7)" id="c7"></div>
+    <div class="cell" onclick="play(8)" id="c8"></div>
+  </div>
+
+  <button class="btn" onclick="reset()">NUEVA PARTIDA</button>
+</div>
+
+<script src="./js/triki.js"></script>
+</body>
+</html>
